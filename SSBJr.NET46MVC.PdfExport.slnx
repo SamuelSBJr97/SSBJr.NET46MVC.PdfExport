@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SSBJr.NET46MVC.PdfExport.Tests/SSBJr.NET46MVC.PdfExport.Tests.csproj" />
+  <Project Path="SSBJr.NET46MVC.PdfExport/SSBJr.NET46MVC.PdfExport.csproj" />
+  <Project Path="SSBJr.NET46MVC.PdfPipe/SSBJr.NET46MVC.PdfPipe.csproj" />
+</Solution>
