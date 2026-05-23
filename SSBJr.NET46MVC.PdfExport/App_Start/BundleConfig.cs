@@ -25,6 +25,13 @@ namespace SSBJr.NET46MVC.PdfExport
             bundles.Add(new StyleBundle("~/Content/css").Include(
                       "~/Content/bootstrap.css",
                       "~/Content/site.css"));
+
+            bundles.Add(new StyleBundle("~/Content/Index").Include(
+                      "~/Content/dataTables.min.css"));
+
+            bundles.Add(new ScriptBundle("~/bundles/Index").Include(
+                    "~/Scripts/dataTables.min.js",
+                    "~/Scripts/Index.js"));
         }
     }
 }
